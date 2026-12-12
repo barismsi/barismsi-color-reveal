@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="284" viewBox="0 0 1200 284" role="img" aria-label="Color Reveal · Blender   /   Python   /   4.12.2">
+<title>Color Reveal · Blender   /   Python   /   4.12.2</title>
+<defs>
+<linearGradient id="shell" x2=".35" y2="1"><stop stop-color="#ffe4af"/><stop offset=".38" stop-color="#ff904c"/><stop offset=".81" stop-color="#f35720"/><stop offset="1" stop-color="#b62e0e"/></linearGradient>
+<linearGradient id="glass" x2=".4" y2="1"><stop stop-color="#40526a"/><stop offset=".5" stop-color="#101d31"/><stop offset="1" stop-color="#060c19"/></linearGradient>
+<linearGradient id="white" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#8095ae"/></linearGradient>
+<radialGradient id="bg" cx=".78" cy=".48" r=".6"><stop stop-color="#ff8950" stop-opacity=".22"/><stop offset="1" stop-color="#121c31" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.3" fill="#fff" opacity=".14"/></pattern>
+<style>
+@media (prefers-reduced-motion:no-preference){.hover{animation:float 5s ease-in-out infinite}.eyes{animation:blink 5.2s infinite}.track{animation:orbit 48s linear infinite}}
+@keyframes float{0%,100%{transform:translateY(5px)}50%{transform:translateY(-6px)}}
+@keyframes blink{0%,42%,46%,100%{transform:scaleY(1)}44%{transform:scaleY(.1)}}
+@keyframes orbit{to{transform:rotate(360deg)}}
+</style></defs>
+<rect width="1200" height="284" rx="27" fill="#0c1220"/><rect width="1200" height="284" rx="27" fill="url(#bg)"/>
+<rect x="610" width="590" height="284" rx="27" fill="url(#grid)"/>
+<g transform="translate(936 142)">
+<g fill="none" stroke="#ff8950" stroke-width="1.5"><circle class="track" r="124" stroke-dasharray="3 10" opacity=".58"/><ellipse rx="228" ry="76" transform="rotate(-19)" opacity=".48"/></g>
+<g fill="#ff8950"><circle cx="-202" cy="85" r="6"/><circle cx="201" cy="-86" r="6"/><path d="M176 53l4 15 15 4 -15 4 -4 15 -4 -15 -15 -4 15 -4ZM-171 -97l3 12 12 3 -12 3 -3 12 -3 -12 -12 -3 12 -3Z"/></g>
+<g transform="rotate(-15)"><circle cx="-52" r="88" fill="url(#white)"/><circle cx="52" r="88" fill="url(#shell)"/><path d="M0 -71A88 88 0 0 0 0 71A88 88 0 0 0 0 -71" fill="#fff7bc"/><circle cx="-52" r="88" fill="none" stroke="white" stroke-opacity=".65" stroke-width="2"/></g></g>
+<g transform="translate(66 66)"><g fill="#ff8950"><path d="M0 0l12 -23h9L9 0zm15 0 12 -23h9L24 0z"/><text x="51" y="-2" font-family="Consolas,monospace" font-size="21" font-weight="bold" letter-spacing="3" xml:space="preserve">01   /   COMPOSITING</text></g>
+<text x="-4" y="99" fill="#f7f8ff" font-family="Arial, sans-serif" font-size="86" font-weight="bold" letter-spacing="-3">Color Reveal<tspan fill="#ff8950">.</tspan></text>
+<text x="0" y="163" fill="#cdd8ea" font-family="Arial,sans-serif" font-size="27" xml:space="preserve">Blender   /   Python   /   4.12.2</text></g></svg>
